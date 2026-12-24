@@ -1,0 +1,45 @@
+# --- Python Bytecode & Caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- PyQt6 / Qt Designer & Build Artifacts ---
+# Uncomment if you compile .ui / .qrc files into Python modules at build time
+# ui_*.py
+# *_rc.py
+*.autosave
+*.qmlc
+*.jsc
+
+# --- Packaging & Distribution (PyInstaller, Nuitka, cx_Freeze, wheel) ---
+build/
+dist/
+*.spec
+*.egg-info/
+.eggs/
+wheels/
+
+# --- Logs, Local Databases & Secrets ---
+*.log
+*.sqlite3
+*.db
+.env
+.env.*
+
+# --- Editors & OS ---
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
